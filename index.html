@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oz-Vitrine Site Web – Logiciels pour les sites des entreprises</title>
+<meta name="description" content="Les logiciels Oz-Vitrine pour les sites web des petites et grandes entreprises : installés sur votre serveur, propriétaires et sécurisés.">
+<meta property="og:site_name" content="Oz-Vitrine">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="haut">
+  <div class="conteneur">
+    <a class="marque" href="./">Oz-Vitrine <small>Site Web</small></a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#logiciels">Logiciels</a>
+      <a href="#engagements">Engagements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="heros">
+  <div class="conteneur">
+    <p class="surtitre">Logiciels pour les sites des entreprises</p>
+    <h1>Des outils installés chez vous, pour protéger ce que vos clients vous confient.</h1>
+    <p class="chapeau">Oz-Vitrine conçoit des logiciels qui s'ajoutent au site web de votre entreprise ou tournent sur votre serveur. Vos données restent chez vous.</p>
+    <div class="actions">
+      <a class="bouton plein" href="#logiciels">Voir les logiciels</a>
+      <a class="bouton vide" href="#contact">Nous écrire</a>
+    </div>
+  </div>
+</div>
+
+<section id="logiciels">
+  <div class="conteneur">
+    <h2>Nos logiciels</h2>
+    <p class="intro">Chaque logiciel a son propre site, avec sa présentation, ses tarifs et son guide d'installation.</p>
+    <div class="editions">
+      <article class="edition">
+        <span class="pour">Sécurité des documents</span>
+        <h3>Oz_Filigrane Entreprises</h3>
+        <p>Filigrane automatique des pièces d'identité et justificatifs que vos clients vous envoient, dès leur réception.</p>
+        <ul>
+          <li>Extension WordPress pour les TPE et PME</li>
+          <li>Serveur multi-projets pour les ETI et grands comptes</li>
+          <li>Original jamais conservé, référence unique sur chaque page</li>
+        </ul>
+        <a class="bouton plein" href="https://ozvitrine.github.io/Oz_Filigrane_Pro/">Découvrir Oz_Filigrane</a>
+      </article>
+      <article class="edition">
+        <span class="pour">Bientôt</span>
+        <h3>D'autres logiciels en préparation</h3>
+        <p>De nouveaux outils pour les sites des entreprises rejoindront cette page. Écrivez-nous pour être prévenu de leur sortie.</p>
+        <a class="bouton vide" href="mailto:ozvitrine@gmail.com?subject=Oz-Vitrine%20Site%20Web%20-%20Nouveaut%C3%A9s">Être prévenu</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="engagements">
+  <div class="conteneur">
+    <h2>Nos engagements</h2>
+    <p class="intro">Les mêmes principes pour tous les logiciels Oz-Vitrine Site Web.</p>
+    <div class="constat">
+      <div><h3>Chez vous</h3><p>Les logiciels s'installent sur votre site ou votre serveur. Vos documents ne passent pas par nos serveurs.</p></div>
+      <div><h3>Logiciel propriétaire</h3><p>Code protégé, licence nominative par installation et mises à jour signées.</p></div>
+      <div><h3>Accompagnement</h3><p>Installation, paramétrage et formation proposés par l'éditeur, à distance ou sur site à Paris.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="conteneur">
+    <h2>Contact</h2>
+    <p class="intro">Une question, un devis, un besoin particulier : écrivez-nous.</p>
+    <a class="bouton plein" href="mailto:ozvitrine@gmail.com?subject=Oz-Vitrine%20Site%20Web">ozvitrine@gmail.com</a>
+  </div>
+</section>
+
+<footer class="bas">
+  <div class="conteneur">
+    <div class="colonnes">
+      <div>
+        <h4>Oz-Vitrine Site Web</h4>
+        <p>Logiciels pour les sites des entreprises, installés chez vous.</p>
+        <p><a href="tel:+33603809323">06 03 80 93 23</a><br><a href="mailto:ozvitrine@gmail.com">ozvitrine@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Logiciels</h4>
+        <ul>
+          <li><a href="https://ozvitrine.github.io/Oz_Filigrane_Pro/">Oz_Filigrane Entreprises</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="https://ozvitrine.github.io/Oz_Filigrane_Pro/mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Oz-Vitrine</span><span>Fait à Paris</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){var b=document.querySelector('.menu-bouton'),m=document.getElementById('menu');if(!b||!m)return;
+b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');b.textContent=o?'✕':'☰';});
+m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');b.textContent='☰';}});})();
+</script>
+
+</body>
+</html>
